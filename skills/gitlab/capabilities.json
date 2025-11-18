@@ -1,0 +1,49 @@
+{
+  "name": "gitlab",
+  "display_name": "GitLab Integration",
+  "version": "2.0.0",
+  "description": "Comprehensive GitLab integration using MCP for repository operations, MRs, branches, and files",
+  "author": "Sharma",
+  "keywords": [
+    "gitlab",
+    "git",
+    "merge-request",
+    "branch",
+    "repository",
+    "mcp",
+    "devops"
+  ],
+  "capabilities": [
+    "merge_request_creation",
+    "merge_request_management",
+    "branch_management",
+    "file_operations",
+    "project_information",
+    "git_operations",
+    "ai_generated_content"
+  ],
+  "requirements": {
+    "git": ">=2.0.0",
+    "mcp_server": "gitlab"
+  },
+  "configuration": {
+    "mcp_server": "GitLab MCP server must be configured in Claude Code settings",
+    "authentication": "Personal Access Token or OAuth configured in MCP"
+  },
+  "commands": [
+    "/gitlab-list-mrs",
+    "/gitlab-create-mr",
+    "/gitlab-get-mr-commits",
+    "/gitlab-post-mr-comment",
+    "/gitlab-checkout-mr",
+    "/gitlab-list-branches",
+    "/gitlab-create-branch"
+  ],
+  "triggers": [
+    "gitlab",
+    "merge request",
+    "MR",
+    "branch",
+    "checkout"
+  ]
+}
