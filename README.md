@@ -37,8 +37,6 @@ A Model Context Protocol server that enables Claude Code to interact directly wi
 - File operations (read, create, update, delete)
 - Multi-file commits
 
-**Setup**: See [MCP Setup Guide](mcp/gitlab-mcp/SETUP_GUIDE.md) for detailed installation instructions.
-
 **Requirements**:
 - Python 3.11 or higher
 - GitLab Personal Access Token
